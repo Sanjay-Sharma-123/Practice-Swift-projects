@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="inapppurchase" rowHeight="137" id="KGk-i7-Jjw" customClass="InAppPurchaseTableViewCell" customModule="Clone_Calculator" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="137"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="137"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalSpacing" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="RFt-Bv-4x0">
+                        <rect key="frame" x="20" y="15" width="280" height="92"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="98J-4L-rRk">
+                                <rect key="frame" x="0.0" y="0.0" width="280" height="32"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Boi-bg-ZJM">
+                                        <rect key="frame" x="0.0" y="0.0" width="280" height="32"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="5T4-Ob-3Xi">
+                                                <rect key="frame" x="0.0" y="0.0" width="40" height="32"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="40" id="yxJ-4m-n67"/>
+                                                </constraints>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Nf7-QL-1zP">
+                                                <rect key="frame" x="40" y="0.0" width="240" height="32"/>
+                                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="20"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="5T4-Ob-3Xi" firstAttribute="leading" secondItem="Boi-bg-ZJM" secondAttribute="leading" id="JNE-Cf-ZW6"/>
+                                            <constraint firstAttribute="bottom" secondItem="5T4-Ob-3Xi" secondAttribute="bottom" id="LcK-3G-eQY"/>
+                                            <constraint firstAttribute="bottom" secondItem="Nf7-QL-1zP" secondAttribute="bottom" id="XWa-xu-TGQ"/>
+                                            <constraint firstAttribute="trailing" secondItem="Nf7-QL-1zP" secondAttribute="trailing" id="b0a-9I-YMr"/>
+                                            <constraint firstItem="Nf7-QL-1zP" firstAttribute="top" secondItem="Boi-bg-ZJM" secondAttribute="top" id="eiV-26-iPu"/>
+                                            <constraint firstItem="5T4-Ob-3Xi" firstAttribute="top" secondItem="Boi-bg-ZJM" secondAttribute="top" id="oiE-oI-HT7"/>
+                                            <constraint firstItem="Nf7-QL-1zP" firstAttribute="leading" secondItem="5T4-Ob-3Xi" secondAttribute="trailing" id="ugB-zg-qBg"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="Boi-bg-ZJM" firstAttribute="top" secondItem="98J-4L-rRk" secondAttribute="top" id="5wW-KQ-Bi6"/>
+                                    <constraint firstAttribute="trailing" secondItem="Boi-bg-ZJM" secondAttribute="trailing" id="E06-f2-1Wk"/>
+                                    <constraint firstItem="Boi-bg-ZJM" firstAttribute="leading" secondItem="98J-4L-rRk" secondAttribute="leading" id="cXn-Vm-cak"/>
+                                    <constraint firstAttribute="bottom" secondItem="Boi-bg-ZJM" secondAttribute="bottom" id="cjV-LO-ouP"/>
+                                </constraints>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="d0t-ZZ-V6s">
+                                <rect key="frame" x="0.0" y="42" width="280" height="50"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="o5b-vm-aLZ">
+                                        <rect key="frame" x="0.0" y="0.0" width="280" height="50"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BTr-PT-UYu">
+                                                <rect key="frame" x="10" y="0.0" width="270" height="50"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="BTr-PT-UYu" secondAttribute="bottom" id="ChL-C7-QBT"/>
+                                            <constraint firstItem="BTr-PT-UYu" firstAttribute="leading" secondItem="o5b-vm-aLZ" secondAttribute="leading" constant="10" id="VlX-iX-sxy"/>
+                                            <constraint firstItem="BTr-PT-UYu" firstAttribute="top" secondItem="o5b-vm-aLZ" secondAttribute="top" id="ha6-Ma-75u"/>
+                                            <constraint firstAttribute="trailing" secondItem="BTr-PT-UYu" secondAttribute="trailing" id="sH6-7v-aQg"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="o5b-vm-aLZ" firstAttribute="top" secondItem="d0t-ZZ-V6s" secondAttribute="top" id="CWc-P1-R63"/>
+                                    <constraint firstItem="o5b-vm-aLZ" firstAttribute="leading" secondItem="d0t-ZZ-V6s" secondAttribute="leading" id="htH-ge-0Zl"/>
+                                    <constraint firstAttribute="trailing" secondItem="o5b-vm-aLZ" secondAttribute="trailing" id="rw0-rd-71e"/>
+                                    <constraint firstAttribute="bottom" secondItem="o5b-vm-aLZ" secondAttribute="bottom" id="yLn-gP-xbW"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                    </stackView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="RFt-Bv-4x0" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="15" id="1oJ-IA-89M"/>
+                    <constraint firstAttribute="trailing" secondItem="RFt-Bv-4x0" secondAttribute="trailing" constant="20" id="3ap-1B-Xu9"/>
+                    <constraint firstItem="RFt-Bv-4x0" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="fAV-Jt-qfY"/>
+                    <constraint firstAttribute="bottom" secondItem="RFt-Bv-4x0" secondAttribute="bottom" constant="30" id="nRj-cZ-US4"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="descrption" destination="BTr-PT-UYu" id="IbO-HL-hPm"/>
+                <outlet property="title" destination="Nf7-QL-1zP" id="xjJ-zT-N9S"/>
+                <outlet property="titleImage" destination="5T4-Ob-3Xi" id="XXt-hj-09b"/>
+            </connections>
+            <point key="canvasLocation" x="132.82442748091603" y="52.464788732394368"/>
+        </tableViewCell>
+    </objects>
+</document>

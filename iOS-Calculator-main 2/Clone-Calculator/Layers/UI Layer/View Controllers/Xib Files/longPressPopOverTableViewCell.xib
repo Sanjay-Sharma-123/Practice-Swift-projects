@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="longPressCell" rowHeight="50" id="KGk-i7-Jjw" customClass="longPressPopOverTableViewCell" customModule="Clone_Calculator" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="DJ6-gh-8My">
+                        <rect key="frame" x="20" y="0.0" width="280" height="50"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fYY-pg-uoV">
+                                <rect key="frame" x="0.0" y="0.0" width="280" height="50"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="l9u-T1-mqR">
+                                        <rect key="frame" x="0.0" y="0.0" width="255" height="50"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gAb-M6-6VB">
+                                                <rect key="frame" x="0.0" y="0.0" width="255" height="50"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                                <color key="textColor" red="0.1106959642" green="0.1106959642" blue="0.1106959642" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="gAb-M6-6VB" secondAttribute="trailing" id="Q9f-UD-QWr"/>
+                                            <constraint firstItem="gAb-M6-6VB" firstAttribute="leading" secondItem="l9u-T1-mqR" secondAttribute="leading" id="Sc0-bE-F9g"/>
+                                            <constraint firstAttribute="bottom" secondItem="gAb-M6-6VB" secondAttribute="bottom" id="Zku-Fs-6LR"/>
+                                            <constraint firstItem="gAb-M6-6VB" firstAttribute="top" secondItem="l9u-T1-mqR" secondAttribute="top" id="cUs-6W-QHL"/>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="A59-pv-LKi">
+                                        <rect key="frame" x="255" y="12.666666666666664" width="25" height="25"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="vFt-Dx-B3S">
+                                                <rect key="frame" x="0.0" y="0.0" width="25" height="25"/>
+                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </imageView>
+                                        </subviews>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="25" id="Df5-Eu-gj1"/>
+                                            <constraint firstItem="vFt-Dx-B3S" firstAttribute="leading" secondItem="A59-pv-LKi" secondAttribute="leading" id="KcE-mJ-0WU"/>
+                                            <constraint firstAttribute="bottom" secondItem="vFt-Dx-B3S" secondAttribute="bottom" id="RJM-aQ-0s6"/>
+                                            <constraint firstItem="vFt-Dx-B3S" firstAttribute="top" secondItem="A59-pv-LKi" secondAttribute="top" id="ZNV-gG-CzD"/>
+                                            <constraint firstAttribute="trailing" secondItem="vFt-Dx-B3S" secondAttribute="trailing" id="bGL-9A-sjZ"/>
+                                            <constraint firstAttribute="height" constant="25" id="ngB-so-hWe"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <color key="tintColor" red="0.1106959642" green="0.1106959642" blue="0.1106959642" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="A59-pv-LKi" secondAttribute="trailing" id="7bc-cg-OR9"/>
+                                    <constraint firstItem="l9u-T1-mqR" firstAttribute="top" secondItem="fYY-pg-uoV" secondAttribute="top" id="MKf-zd-biD"/>
+                                    <constraint firstAttribute="bottom" secondItem="l9u-T1-mqR" secondAttribute="bottom" id="UQy-K6-y6q"/>
+                                    <constraint firstItem="A59-pv-LKi" firstAttribute="centerY" secondItem="fYY-pg-uoV" secondAttribute="centerY" id="ddm-3b-GUC"/>
+                                    <constraint firstItem="A59-pv-LKi" firstAttribute="leading" secondItem="l9u-T1-mqR" secondAttribute="trailing" id="mI0-Xh-ZcG"/>
+                                    <constraint firstItem="l9u-T1-mqR" firstAttribute="leading" secondItem="fYY-pg-uoV" secondAttribute="leading" id="uE4-jp-H4j"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="tintColor" red="0.1106959642" green="0.1106959642" blue="0.1106959642" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="3m7-sk-7Bj"/>
+                            <constraint firstItem="fYY-pg-uoV" firstAttribute="top" secondItem="DJ6-gh-8My" secondAttribute="top" id="Mtt-Ig-rou"/>
+                            <constraint firstAttribute="bottom" secondItem="fYY-pg-uoV" secondAttribute="bottom" id="QDJ-NO-waS"/>
+                            <constraint firstAttribute="trailing" secondItem="fYY-pg-uoV" secondAttribute="trailing" id="iC6-FJ-JdR"/>
+                            <constraint firstItem="fYY-pg-uoV" firstAttribute="leading" secondItem="DJ6-gh-8My" secondAttribute="leading" id="j1I-0d-Gvu"/>
+                        </constraints>
+                    </stackView>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="DJ6-gh-8My" secondAttribute="bottom" id="59p-v8-0iN"/>
+                    <constraint firstItem="DJ6-gh-8My" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="Rtz-H7-qwq"/>
+                    <constraint firstItem="DJ6-gh-8My" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="l3v-7B-Mbc"/>
+                    <constraint firstAttribute="trailing" secondItem="DJ6-gh-8My" secondAttribute="trailing" constant="20" id="sZh-fw-fzT"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="1" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="cellImageView" destination="vFt-Dx-B3S" id="T2I-Ey-D3c"/>
+                <outlet property="cellLabel" destination="gAb-M6-6VB" id="qe9-2D-Z01"/>
+            </connections>
+            <point key="canvasLocation" x="103.81679389312977" y="19.718309859154932"/>
+        </tableViewCell>
+    </objects>
+</document>

@@ -1,0 +1,603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		51E959732B357BD900E69798 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E959722B357BD900E69798 /* AppDelegate.swift */; };
+		51E959752B357BD900E69798 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E959742B357BD900E69798 /* SceneDelegate.swift */; };
+		51E959772B357BD900E69798 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E959762B357BD900E69798 /* ViewController.swift */; };
+		51E9597A2B357BD900E69798 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 51E959782B357BD900E69798 /* Main.storyboard */; };
+		51E9597C2B357BDB00E69798 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51E9597B2B357BDB00E69798 /* Assets.xcassets */; };
+		51E9597F2B357BDB00E69798 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 51E9597D2B357BDB00E69798 /* LaunchScreen.storyboard */; };
+		51E9598A2B357BDC00E69798 /* MultiplicationAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E959892B357BDC00E69798 /* MultiplicationAppTests.swift */; };
+		51E959942B357BDC00E69798 /* MultiplicationAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E959932B357BDC00E69798 /* MultiplicationAppUITests.swift */; };
+		51E959962B357BDC00E69798 /* MultiplicationAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E959952B357BDC00E69798 /* MultiplicationAppUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		51E959862B357BDC00E69798 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 51E959672B357BD900E69798 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51E9596E2B357BD900E69798;
+			remoteInfo = MultiplicationApp;
+		};
+		51E959902B357BDC00E69798 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 51E959672B357BD900E69798 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 51E9596E2B357BD900E69798;
+			remoteInfo = MultiplicationApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		51E9596F2B357BD900E69798 /* MultiplicationApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MultiplicationApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51E959722B357BD900E69798 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		51E959742B357BD900E69798 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		51E959762B357BD900E69798 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		51E959792B357BD900E69798 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		51E9597B2B357BDB00E69798 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		51E9597E2B357BDB00E69798 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		51E959802B357BDB00E69798 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		51E959852B357BDC00E69798 /* MultiplicationAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MultiplicationAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		51E959892B357BDC00E69798 /* MultiplicationAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiplicationAppTests.swift; sourceTree = "<group>"; };
+		51E9598F2B357BDC00E69798 /* MultiplicationAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MultiplicationAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		51E959932B357BDC00E69798 /* MultiplicationAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiplicationAppUITests.swift; sourceTree = "<group>"; };
+		51E959952B357BDC00E69798 /* MultiplicationAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiplicationAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		51E9596C2B357BD900E69798 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E959822B357BDC00E69798 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E9598C2B357BDC00E69798 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		51E959662B357BD900E69798 = {
+			isa = PBXGroup;
+			children = (
+				51E959712B357BD900E69798 /* MultiplicationApp */,
+				51E959882B357BDC00E69798 /* MultiplicationAppTests */,
+				51E959922B357BDC00E69798 /* MultiplicationAppUITests */,
+				51E959702B357BD900E69798 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		51E959702B357BD900E69798 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				51E9596F2B357BD900E69798 /* MultiplicationApp.app */,
+				51E959852B357BDC00E69798 /* MultiplicationAppTests.xctest */,
+				51E9598F2B357BDC00E69798 /* MultiplicationAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		51E959712B357BD900E69798 /* MultiplicationApp */ = {
+			isa = PBXGroup;
+			children = (
+				51E959722B357BD900E69798 /* AppDelegate.swift */,
+				51E959742B357BD900E69798 /* SceneDelegate.swift */,
+				51E959762B357BD900E69798 /* ViewController.swift */,
+				51E959782B357BD900E69798 /* Main.storyboard */,
+				51E9597B2B357BDB00E69798 /* Assets.xcassets */,
+				51E9597D2B357BDB00E69798 /* LaunchScreen.storyboard */,
+				51E959802B357BDB00E69798 /* Info.plist */,
+			);
+			path = MultiplicationApp;
+			sourceTree = "<group>";
+		};
+		51E959882B357BDC00E69798 /* MultiplicationAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				51E959892B357BDC00E69798 /* MultiplicationAppTests.swift */,
+			);
+			path = MultiplicationAppTests;
+			sourceTree = "<group>";
+		};
+		51E959922B357BDC00E69798 /* MultiplicationAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				51E959932B357BDC00E69798 /* MultiplicationAppUITests.swift */,
+				51E959952B357BDC00E69798 /* MultiplicationAppUITestsLaunchTests.swift */,
+			);
+			path = MultiplicationAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		51E9596E2B357BD900E69798 /* MultiplicationApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51E959992B357BDC00E69798 /* Build configuration list for PBXNativeTarget "MultiplicationApp" */;
+			buildPhases = (
+				51E9596B2B357BD900E69798 /* Sources */,
+				51E9596C2B357BD900E69798 /* Frameworks */,
+				51E9596D2B357BD900E69798 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MultiplicationApp;
+			productName = MultiplicationApp;
+			productReference = 51E9596F2B357BD900E69798 /* MultiplicationApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		51E959842B357BDC00E69798 /* MultiplicationAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51E9599C2B357BDC00E69798 /* Build configuration list for PBXNativeTarget "MultiplicationAppTests" */;
+			buildPhases = (
+				51E959812B357BDC00E69798 /* Sources */,
+				51E959822B357BDC00E69798 /* Frameworks */,
+				51E959832B357BDC00E69798 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51E959872B357BDC00E69798 /* PBXTargetDependency */,
+			);
+			name = MultiplicationAppTests;
+			productName = MultiplicationAppTests;
+			productReference = 51E959852B357BDC00E69798 /* MultiplicationAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		51E9598E2B357BDC00E69798 /* MultiplicationAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51E9599F2B357BDC00E69798 /* Build configuration list for PBXNativeTarget "MultiplicationAppUITests" */;
+			buildPhases = (
+				51E9598B2B357BDC00E69798 /* Sources */,
+				51E9598C2B357BDC00E69798 /* Frameworks */,
+				51E9598D2B357BDC00E69798 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				51E959912B357BDC00E69798 /* PBXTargetDependency */,
+			);
+			name = MultiplicationAppUITests;
+			productName = MultiplicationAppUITests;
+			productReference = 51E9598F2B357BDC00E69798 /* MultiplicationAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		51E959672B357BD900E69798 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					51E9596E2B357BD900E69798 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					51E959842B357BDC00E69798 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 51E9596E2B357BD900E69798;
+					};
+					51E9598E2B357BDC00E69798 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 51E9596E2B357BD900E69798;
+					};
+				};
+			};
+			buildConfigurationList = 51E9596A2B357BD900E69798 /* Build configuration list for PBXProject "MultiplicationApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 51E959662B357BD900E69798;
+			productRefGroup = 51E959702B357BD900E69798 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				51E9596E2B357BD900E69798 /* MultiplicationApp */,
+				51E959842B357BDC00E69798 /* MultiplicationAppTests */,
+				51E9598E2B357BDC00E69798 /* MultiplicationAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		51E9596D2B357BD900E69798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51E9597F2B357BDB00E69798 /* LaunchScreen.storyboard in Resources */,
+				51E9597C2B357BDB00E69798 /* Assets.xcassets in Resources */,
+				51E9597A2B357BD900E69798 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E959832B357BDC00E69798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E9598D2B357BDC00E69798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		51E9596B2B357BD900E69798 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51E959772B357BD900E69798 /* ViewController.swift in Sources */,
+				51E959732B357BD900E69798 /* AppDelegate.swift in Sources */,
+				51E959752B357BD900E69798 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E959812B357BDC00E69798 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51E9598A2B357BDC00E69798 /* MultiplicationAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E9598B2B357BDC00E69798 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51E959962B357BDC00E69798 /* MultiplicationAppUITestsLaunchTests.swift in Sources */,
+				51E959942B357BDC00E69798 /* MultiplicationAppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		51E959872B357BDC00E69798 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 51E9596E2B357BD900E69798 /* MultiplicationApp */;
+			targetProxy = 51E959862B357BDC00E69798 /* PBXContainerItemProxy */;
+		};
+		51E959912B357BDC00E69798 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 51E9596E2B357BD900E69798 /* MultiplicationApp */;
+			targetProxy = 51E959902B357BDC00E69798 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		51E959782B357BD900E69798 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				51E959792B357BD900E69798 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		51E9597D2B357BDB00E69798 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				51E9597E2B357BDB00E69798 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		51E959972B357BDC00E69798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		51E959982B357BDC00E69798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		51E9599A2B357BDC00E69798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MultiplicationApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.MultiplicationApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		51E9599B2B357BDC00E69798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MultiplicationApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.MultiplicationApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		51E9599D2B357BDC00E69798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.MultiplicationAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiplicationApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MultiplicationApp";
+			};
+			name = Debug;
+		};
+		51E9599E2B357BDC00E69798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.MultiplicationAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiplicationApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MultiplicationApp";
+			};
+			name = Release;
+		};
+		51E959A02B357BDC00E69798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.MultiplicationAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MultiplicationApp;
+			};
+			name = Debug;
+		};
+		51E959A12B357BDC00E69798 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.MultiplicationAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MultiplicationApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		51E9596A2B357BD900E69798 /* Build configuration list for PBXProject "MultiplicationApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51E959972B357BDC00E69798 /* Debug */,
+				51E959982B357BDC00E69798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51E959992B357BDC00E69798 /* Build configuration list for PBXNativeTarget "MultiplicationApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51E9599A2B357BDC00E69798 /* Debug */,
+				51E9599B2B357BDC00E69798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51E9599C2B357BDC00E69798 /* Build configuration list for PBXNativeTarget "MultiplicationAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51E9599D2B357BDC00E69798 /* Debug */,
+				51E9599E2B357BDC00E69798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51E9599F2B357BDC00E69798 /* Build configuration list for PBXNativeTarget "MultiplicationAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51E959A02B357BDC00E69798 /* Debug */,
+				51E959A12B357BDC00E69798 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 51E959672B357BD900E69798 /* Project object */;
+}

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "C5C90F2F-4942-440E-8198-22AEE0F07A34"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "FD86CEDF-DC61-4F96-B146-E30F39F326FC"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "EmpData/AddEmployeeDetailsVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "94"
+            endingLineNumber = "94"
+            landmarkName = "saveEmployeeDetails(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "FD86CEDF-DC61-4F96-B146-E30F39F326FC - 48cee669805a7f48"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EmpData.AddEmployeeDetailsVC.saveEmployeeDetails(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "EmpData"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/zencolor/Desktop/Practice/Swift/EmpData/EmpData/AddEmployeeDetailsVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "94"
+                  endingLineNumber = "94"
+                  offsetFromSymbolStart = "3553">
+               </Location>
+               <Location
+                  uuid = "FD86CEDF-DC61-4F96-B146-E30F39F326FC - 48cee669805a7f48"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EmpData.AddEmployeeDetailsVC.saveEmployeeDetails(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "EmpData"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/zencolor/Desktop/Practice/Swift/EmpData/EmpData/AddEmployeeDetailsVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "94"
+                  endingLineNumber = "94"
+                  offsetFromSymbolStart = "3692">
+               </Location>
+               <Location
+                  uuid = "FD86CEDF-DC61-4F96-B146-E30F39F326FC - 48cee669805a7f48"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EmpData.AddEmployeeDetailsVC.saveEmployeeDetails(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "EmpData"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/zencolor/Desktop/Practice/Swift/EmpData/EmpData/AddEmployeeDetailsVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "94"
+                  endingLineNumber = "94"
+                  offsetFromSymbolStart = "10272">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "FA4E5099-A8BA-4C16-8305-A8F735016985"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "EmpData/AddEmployeeDetailsVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "122"
+            endingLineNumber = "122"
+            landmarkName = "saveEmployeeDetails(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "FA4E5099-A8BA-4C16-8305-A8F735016985 - 48cee669805a7bb4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EmpData.AddEmployeeDetailsVC.saveEmployeeDetails(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "EmpData"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/zencolor/Desktop/Practice/Swift/EmpData/EmpData/AddEmployeeDetailsVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "122"
+                  endingLineNumber = "122"
+                  offsetFromSymbolStart = "7122">
+               </Location>
+               <Location
+                  uuid = "FA4E5099-A8BA-4C16-8305-A8F735016985 - 48cee669805a7bb4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EmpData.AddEmployeeDetailsVC.saveEmployeeDetails(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "EmpData"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/zencolor/Desktop/Practice/Swift/EmpData/EmpData/AddEmployeeDetailsVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "122"
+                  endingLineNumber = "122"
+                  offsetFromSymbolStart = "7261">
+               </Location>
+               <Location
+                  uuid = "FA4E5099-A8BA-4C16-8305-A8F735016985 - 48cee669805a7bb4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "EmpData.AddEmployeeDetailsVC.saveEmployeeDetails(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "EmpData"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/zencolor/Desktop/Practice/Swift/EmpData/EmpData/AddEmployeeDetailsVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "122"
+                  endingLineNumber = "122"
+                  offsetFromSymbolStart = "10621">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

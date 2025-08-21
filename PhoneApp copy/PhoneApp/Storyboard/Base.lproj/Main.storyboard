@@ -1,0 +1,924 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="eee-jz-5C9">
+    <device id="retina6_72" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22684"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="Stack View standard spacing" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Favorite-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="FavoritesViewController" customModule="PhoneApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="50" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="FiW-9s-oa5">
+                                <rect key="frame" x="0.0" y="103" width="430" height="746"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="favoriteContact" rowHeight="50" id="FlQ-wb-cil">
+                                        <rect key="frame" x="0.0" y="50" width="430" height="50"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="FlQ-wb-cil" id="LqL-y9-Qwj">
+                                            <rect key="frame" x="0.0" y="0.0" width="430" height="50"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="wRH-hh-29g"/>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="Pci-nL-I5a"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="FiW-9s-oa5" secondAttribute="trailing" id="8ci-1X-ynz"/>
+                            <constraint firstItem="FiW-9s-oa5" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="8ol-0k-5Um"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="FiW-9s-oa5" secondAttribute="bottom" id="IdJ-Eu-fia"/>
+                            <constraint firstItem="FiW-9s-oa5" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="mXs-Tk-Woq"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Favorite" id="ErJ-41-O8K">
+                        <barButtonItem key="leftBarButtonItem" systemItem="add" id="E9H-Gf-DqW">
+                            <connections>
+                                <action selector="addNewContact:" destination="BYZ-38-t0r" id="VNl-Sx-QHC"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" systemItem="edit" id="IFk-gG-POU">
+                            <connections>
+                                <action selector="editFavoriteContacts:" destination="BYZ-38-t0r" id="8ii-MJ-JmY"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="addBarButton" destination="E9H-Gf-DqW" id="y1c-Hx-vcB"/>
+                        <outlet property="editBarButton" destination="IFk-gG-POU" id="adi-TA-E6M"/>
+                        <outlet property="favoriteContactsTableView" destination="FiW-9s-oa5" id="F79-fO-Ax1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2832.5581395348836" y="-1301.0729613733906"/>
+        </scene>
+        <!--Recents View Controller-->
+        <scene sceneID="pJI-TP-r2e">
+            <objects>
+                <viewController id="kVR-rw-9DH" customClass="RecentsViewController" customModule="PhoneApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Sle-CA-AGz">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Recents" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Unc-aI-joZ">
+                                <rect key="frame" x="132.66666666666666" y="438" width="166.99999999999997" height="58"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="48"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="p6G-Lx-0nG"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Unc-aI-joZ" firstAttribute="centerX" secondItem="Sle-CA-AGz" secondAttribute="centerX" constant="1" id="KHx-7I-CCo"/>
+                            <constraint firstItem="Unc-aI-joZ" firstAttribute="centerY" secondItem="Sle-CA-AGz" secondAttribute="centerY" constant="1" id="ugj-nF-8NB"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" systemItem="recents" id="RqK-PD-pwa"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hMe-hF-9Gw" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1934" y="-654"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="PrH-Bx-cx6">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="eee-jz-5C9" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="5JA-zV-M0t">
+                        <rect key="frame" x="0.0" y="59" width="430" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="ZtP-9f-aC1" kind="relationship" relationship="rootViewController" id="wmw-uF-Mzh"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5mg-4S-VKq" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="112" y="4"/>
+        </scene>
+        <!--Custom Tab Bar Controller-->
+        <scene sceneID="Qcp-d1-Y1C">
+            <objects>
+                <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="ZtP-9f-aC1" customClass="CustomTabBarController" customModule="PhoneApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="j6Z-2S-mGH"/>
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" itemPositioning="centered" id="eln-fa-9wg">
+                        <rect key="frame" x="0.0" y="0.0" width="1000" height="1000"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="tintColor" systemColor="tintColor"/>
+                    </tabBar>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="intialIndex">
+                            <integer key="value" value="3"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <segue destination="U11-ca-tVf" kind="relationship" relationship="viewControllers" id="G4z-le-xe2"/>
+                        <segue destination="kVR-rw-9DH" kind="relationship" relationship="viewControllers" id="UDf-Th-yuh"/>
+                        <segue destination="GnQ-oD-iQu" kind="relationship" relationship="viewControllers" id="KgZ-bQ-N3r"/>
+                        <segue destination="UVR-em-pSE" kind="relationship" relationship="viewControllers" id="a2G-Or-pJe"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Uqi-a1-KsT" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1060.3053435114502" y="3.5211267605633805"/>
+        </scene>
+        <!--Contacts-->
+        <scene sceneID="leB-oh-QCf">
+            <objects>
+                <viewController storyboardIdentifier="contactVC" id="PBv-id-69i" customClass="ContactsViewController" customModule="PhoneApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="v1N-HT-sva">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <searchBar contentMode="redraw" placeholder="Search" translatesAutoresizingMaskIntoConstraints="NO" id="BTb-jF-4xt">
+                                <rect key="frame" x="20" y="165" width="390" height="56"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </searchBar>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="4AQ-e7-Y0X">
+                                <rect key="frame" x="0.0" y="221" width="430" height="628"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="cell" rowHeight="50" id="Fiu-Zw-Vnb">
+                                        <rect key="frame" x="0.0" y="50" width="430" height="50"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Fiu-Zw-Vnb" id="YU8-DN-ELR">
+                                            <rect key="frame" x="0.0" y="0.0" width="430" height="50"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="mhN-Kt-AMW"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="mhN-Kt-AMW" firstAttribute="trailing" secondItem="4AQ-e7-Y0X" secondAttribute="trailing" id="AiZ-n0-jeb"/>
+                            <constraint firstItem="BTb-jF-4xt" firstAttribute="leading" secondItem="mhN-Kt-AMW" secondAttribute="leading" constant="20" id="RDO-Bd-chP"/>
+                            <constraint firstItem="mhN-Kt-AMW" firstAttribute="bottom" secondItem="4AQ-e7-Y0X" secondAttribute="bottom" id="dLx-u6-g19"/>
+                            <constraint firstItem="BTb-jF-4xt" firstAttribute="top" secondItem="mhN-Kt-AMW" secondAttribute="top" constant="10" id="l7L-VJ-gDS"/>
+                            <constraint firstItem="4AQ-e7-Y0X" firstAttribute="top" secondItem="BTb-jF-4xt" secondAttribute="bottom" id="oaB-XX-vbN"/>
+                            <constraint firstAttribute="trailing" secondItem="BTb-jF-4xt" secondAttribute="trailing" constant="20" id="t3J-XY-L36"/>
+                            <constraint firstItem="4AQ-e7-Y0X" firstAttribute="leading" secondItem="mhN-Kt-AMW" secondAttribute="leading" id="tIW-2G-OFB"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Contacts" id="F8y-LQ-sEU">
+                        <barButtonItem key="leftBarButtonItem" systemItem="edit" id="x9e-A2-e3Y">
+                            <connections>
+                                <action selector="editContacts:" destination="PBv-id-69i" id="Qco-tk-Ybe"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="kAm-Qf-6CF">
+                            <connections>
+                                <action selector="addNewContact:" destination="PBv-id-69i" id="R1h-tx-FKd"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="addBarButton" destination="kAm-Qf-6CF" id="rac-KF-036"/>
+                        <outlet property="contactTableView" destination="4AQ-e7-Y0X" id="ggs-Df-Yel"/>
+                        <outlet property="editBarButton" destination="x9e-A2-e3Y" id="Rmy-FL-6ih"/>
+                        <outlet property="searchContactName" destination="BTb-jF-4xt" id="OaF-GV-m0S"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="92F-aD-Xgn" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2740" y="4"/>
+        </scene>
+        <!--Update Contact Details View Controller-->
+        <scene sceneID="7g8-Oo-W2j">
+            <objects>
+                <viewController storyboardIdentifier="updateContactDetails" id="6u1-Ll-gtJ" customClass="UpdateContactDetailsViewController" customModule="PhoneApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="bnh-6F-8St">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <navigationBar contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="uet-sV-qc3">
+                                <rect key="frame" x="0.0" y="59" width="430" height="44"/>
+                                <items>
+                                    <navigationItem title="Update Contact " id="mI9-Pl-0bR">
+                                        <barButtonItem key="leftBarButtonItem" systemItem="cancel" id="ex8-8h-URi">
+                                            <connections>
+                                                <action selector="cancelBarButtonItemTapped:" destination="6u1-Ll-gtJ" id="WOt-U9-kcF"/>
+                                            </connections>
+                                        </barButtonItem>
+                                        <barButtonItem key="rightBarButtonItem" systemItem="save" id="gfq-UL-vfm">
+                                            <connections>
+                                                <action selector="saveBarButtonItemTapped:" destination="6u1-Ll-gtJ" id="aIa-aH-jOQ"/>
+                                            </connections>
+                                        </barButtonItem>
+                                    </navigationItem>
+                                </items>
+                            </navigationBar>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Contact" translatesAutoresizingMaskIntoConstraints="NO" id="xKd-tH-KBa">
+                                <rect key="frame" x="95" y="123" width="240" height="240"/>
+                                <color key="backgroundColor" systemColor="tertiarySystemGroupedBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="240" id="TTN-He-QD1"/>
+                                    <constraint firstAttribute="height" constant="240" id="dNc-VO-4vM"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="120"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="clipToBounds" value="YES"/>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gEM-cK-0ox">
+                                <rect key="frame" x="175" y="373" width="80" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Update"/>
+                                <connections>
+                                    <action selector="updateImage:" destination="6u1-Ll-gtJ" eventType="touchUpInside" id="svw-9C-n3W"/>
+                                </connections>
+                            </button>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="First name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="HdX-1x-a65">
+                                <rect key="frame" x="20" y="436" width="390" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="GK1-C2-nU5"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Phone number" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="6Yq-0H-tcs">
+                                <rect key="frame" x="20" y="586" width="390" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="sba-7V-LK6"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Add to favorite :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iFg-GM-i2U">
+                                <rect key="frame" x="20" y="661" width="165" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="165" id="pJB-LV-X9r"/>
+                                    <constraint firstAttribute="height" constant="45" id="qbe-BP-YDa"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="24"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="roy-OO-6tK">
+                                <rect key="frame" x="190" y="661" width="59" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="e6k-iA-epf"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="Favorites"/>
+                                <connections>
+                                    <action selector="favoriteIconTapped:" destination="6u1-Ll-gtJ" eventType="touchUpInside" id="4f2-hG-V6P"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yIi-QI-CYC">
+                                <rect key="frame" x="20" y="736" width="390" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Delete"/>
+                                <connections>
+                                    <action selector="deleteButtonTappedWith_sender:" destination="6u1-Ll-gtJ" eventType="touchUpInside" id="uGG-hs-USp"/>
+                                </connections>
+                            </button>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Last name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="G6a-uV-bwa">
+                                <rect key="frame" x="20" y="511" width="390" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="c2m-dY-6Xk"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="pg7-Rv-qzt"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="uet-sV-qc3" firstAttribute="top" secondItem="pg7-Rv-qzt" secondAttribute="top" id="2sC-v5-rg9"/>
+                            <constraint firstItem="G6a-uV-bwa" firstAttribute="top" secondItem="HdX-1x-a65" secondAttribute="bottom" constant="30" id="4yc-8x-wt2"/>
+                            <constraint firstItem="6Yq-0H-tcs" firstAttribute="leading" secondItem="pg7-Rv-qzt" secondAttribute="leading" constant="20" id="Aay-cl-Sxj"/>
+                            <constraint firstItem="gEM-cK-0ox" firstAttribute="top" secondItem="xKd-tH-KBa" secondAttribute="bottom" constant="10" id="CIk-OK-rw6"/>
+                            <constraint firstItem="pg7-Rv-qzt" firstAttribute="trailing" secondItem="yIi-QI-CYC" secondAttribute="trailing" constant="20" id="Dza-KE-ae4"/>
+                            <constraint firstItem="iFg-GM-i2U" firstAttribute="leading" secondItem="pg7-Rv-qzt" secondAttribute="leading" constant="20" id="JGY-Tu-U1q"/>
+                            <constraint firstItem="xKd-tH-KBa" firstAttribute="top" secondItem="uet-sV-qc3" secondAttribute="bottom" constant="20" id="PFK-dE-Nhi"/>
+                            <constraint firstItem="yIi-QI-CYC" firstAttribute="top" secondItem="iFg-GM-i2U" secondAttribute="bottom" constant="30" id="QoM-vG-hDX"/>
+                            <constraint firstItem="iFg-GM-i2U" firstAttribute="top" secondItem="6Yq-0H-tcs" secondAttribute="bottom" constant="30" id="XRl-6O-VL5"/>
+                            <constraint firstItem="gEM-cK-0ox" firstAttribute="centerX" secondItem="bnh-6F-8St" secondAttribute="centerX" id="YRT-S6-Q3C"/>
+                            <constraint firstItem="6Yq-0H-tcs" firstAttribute="top" secondItem="G6a-uV-bwa" secondAttribute="bottom" constant="30" id="b05-RU-jeT"/>
+                            <constraint firstItem="uet-sV-qc3" firstAttribute="leading" secondItem="bnh-6F-8St" secondAttribute="leading" id="be2-ti-ydj"/>
+                            <constraint firstItem="yIi-QI-CYC" firstAttribute="leading" secondItem="pg7-Rv-qzt" secondAttribute="leading" constant="20" id="bht-kZ-LMP"/>
+                            <constraint firstItem="xKd-tH-KBa" firstAttribute="centerX" secondItem="bnh-6F-8St" secondAttribute="centerX" id="ddy-g9-RfO"/>
+                            <constraint firstItem="HdX-1x-a65" firstAttribute="leading" secondItem="pg7-Rv-qzt" secondAttribute="leading" constant="20" id="gsV-eC-jFF"/>
+                            <constraint firstItem="roy-OO-6tK" firstAttribute="leading" secondItem="iFg-GM-i2U" secondAttribute="trailing" constant="5" id="hgd-Am-22a"/>
+                            <constraint firstItem="pg7-Rv-qzt" firstAttribute="trailing" secondItem="G6a-uV-bwa" secondAttribute="trailing" constant="20" id="jEu-yM-AWM"/>
+                            <constraint firstItem="pg7-Rv-qzt" firstAttribute="trailing" secondItem="uet-sV-qc3" secondAttribute="trailing" id="ncT-mY-zTo"/>
+                            <constraint firstItem="G6a-uV-bwa" firstAttribute="leading" secondItem="pg7-Rv-qzt" secondAttribute="leading" constant="20" id="oJ2-SB-X02"/>
+                            <constraint firstItem="HdX-1x-a65" firstAttribute="top" secondItem="gEM-cK-0ox" secondAttribute="bottom" constant="28" id="plD-El-ycm"/>
+                            <constraint firstItem="pg7-Rv-qzt" firstAttribute="trailing" secondItem="HdX-1x-a65" secondAttribute="trailing" constant="20" id="tQp-TT-yy8"/>
+                            <constraint firstItem="roy-OO-6tK" firstAttribute="top" secondItem="iFg-GM-i2U" secondAttribute="top" id="u89-VD-UkK"/>
+                            <constraint firstItem="pg7-Rv-qzt" firstAttribute="trailing" secondItem="6Yq-0H-tcs" secondAttribute="trailing" constant="20" id="wUM-zq-Tw5"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="hkv-1W-7E2"/>
+                    <connections>
+                        <outlet property="favoriteIcon" destination="roy-OO-6tK" id="tBl-8i-nbD"/>
+                        <outlet property="favoriteLabel" destination="iFg-GM-i2U" id="KtM-YC-i8L"/>
+                        <outlet property="firstName" destination="HdX-1x-a65" id="oVD-xd-ZUd"/>
+                        <outlet property="imageView" destination="xKd-tH-KBa" id="mI2-dK-qob"/>
+                        <outlet property="lastName" destination="G6a-uV-bwa" id="qnB-r1-9eW"/>
+                        <outlet property="phoneNumber" destination="6Yq-0H-tcs" id="fqK-zE-6Jt"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="cov-31-6V7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3455" y="4"/>
+        </scene>
+        <!--Keypad-->
+        <scene sceneID="wGY-YG-sou">
+            <objects>
+                <viewController id="UVR-em-pSE" customClass="KeypadViewController" customModule="PhoneApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="eew-iS-rhz">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacingType="standard" translatesAutoresizingMaskIntoConstraints="NO" id="WdX-xC-bse">
+                                <rect key="frame" x="60" y="296" width="310" height="70"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="45" translatesAutoresizingMaskIntoConstraints="NO" id="cV1-9I-kgo">
+                                        <rect key="frame" x="0.0" y="0.0" width="310" height="70"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bSo-dh-9xr" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="1"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="3ui-eF-U0A"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FnY-00-wqA" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="118.33333333333334" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="2"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="9QX-gZ-2kl"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WDJ-1g-xIl" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="236.66666666666674" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="3"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="Haj-Oe-61Z"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="cV1-9I-kgo" firstAttribute="top" secondItem="WdX-xC-bse" secondAttribute="top" id="4Nl-jQ-NZh"/>
+                                    <constraint firstAttribute="height" constant="70" id="lHA-f0-4dS"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="32"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="NQ1-hm-jAk">
+                                <rect key="frame" x="60" y="396" width="310" height="70"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="45" translatesAutoresizingMaskIntoConstraints="NO" id="RaP-Gq-gRS">
+                                        <rect key="frame" x="0.0" y="0.0" width="310" height="70"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aCi-7Z-1ee" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="4"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="x2c-Rq-9YO"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="5" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gic-oe-iBm" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="118.33333333333334" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="5"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="OnU-5x-e21"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="6" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="646-0g-AHN" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="236.66666666666674" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="6"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="ufz-N9-b0D"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="2XX-Dk-UW5"/>
+                                    <constraint firstItem="RaP-Gq-gRS" firstAttribute="top" secondItem="NQ1-hm-jAk" secondAttribute="top" id="xue-NR-k7e"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="32"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="w2Q-O6-4Ad">
+                                <rect key="frame" x="60" y="496" width="310" height="70"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="45" translatesAutoresizingMaskIntoConstraints="NO" id="47F-k1-ERc">
+                                        <rect key="frame" x="0.0" y="0.0" width="310" height="70"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="7" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GZ8-I2-zs6" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="7"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="WPq-jl-Lln"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="8" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7Vi-li-ywN" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="118.33333333333334" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="8"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="kBB-US-mBz"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="9" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="I0A-N4-Ibz" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="236.66666666666674" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="9"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="VwO-dt-1Jx"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="C94-wr-vhD"/>
+                                    <constraint firstItem="47F-k1-ERc" firstAttribute="top" secondItem="w2Q-O6-4Ad" secondAttribute="top" id="OP7-7e-e9J"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="32"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </stackView>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="N2R-8h-WOT">
+                                <rect key="frame" x="20" y="123" width="390" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="c9G-xD-XXg"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="borderStyle" value="NO"/>
+                                </userDefinedRuntimeAttributes>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cAV-Tg-ic9">
+                                <rect key="frame" x="172.66666666666666" y="676" width="84.999999999999972" height="85"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="85" id="DTb-Jr-MEf"/>
+                                    <constraint firstAttribute="width" constant="85" id="dDW-At-x7X"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="Call"/>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="cuA-Zm-Jzt">
+                                <rect key="frame" x="60" y="596" width="310" height="70"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="45" translatesAutoresizingMaskIntoConstraints="NO" id="7kP-kx-kKU">
+                                        <rect key="frame" x="0.0" y="0.0" width="310" height="70"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HGv-Yf-vEu" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="*"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="nkG-sD-GFs"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zoe-t4-u98" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="118.33333333333334" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="0"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="GLS-eK-D4C"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jFe-s0-QAz" customClass="CustomDialButton" customModule="PhoneApp" customModuleProvider="target">
+                                                <rect key="frame" x="236.66666666666674" y="0.0" width="70" height="70"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="#"/>
+                                                <connections>
+                                                    <action selector="numberPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="bUs-bl-pjy"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="7kP-kx-kKU" firstAttribute="top" secondItem="cuA-Zm-Jzt" secondAttribute="top" id="Nlc-HB-Gs6"/>
+                                    <constraint firstAttribute="height" constant="70" id="zd6-VC-dgb"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="32"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WmW-ks-I7g">
+                                <rect key="frame" x="154.66666666666666" y="168" width="120.99999999999997" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="35" id="4vg-Ad-SGP"/>
+                                    <constraint firstAttribute="width" constant="121" id="Lxb-hh-7Bh"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Add Number"/>
+                                <connections>
+                                    <action selector="addNumber:" destination="UVR-em-pSE" eventType="touchUpInside" id="Taa-6Y-6Kn"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8lZ-Br-ulQ">
+                                <rect key="frame" x="90" y="208" width="250" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="250" id="HWJ-5w-PCS"/>
+                                    <constraint firstAttribute="height" constant="35" id="MWY-KB-Yc0"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="Contact" imagePlacement="trailing" title="Create New Contact" imagePadding="20"/>
+                                <connections>
+                                    <action selector="createNewCont:" destination="UVR-em-pSE" eventType="touchUpInside" id="26j-Fx-vlK"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GMi-uK-n8a">
+                                <rect key="frame" x="90" y="248" width="250" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="250" id="2Ew-9P-J7G"/>
+                                    <constraint firstAttribute="height" constant="35" id="NR9-dx-i57"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="AddContact" imagePlacement="trailing" title="Add to Existing Contact"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ei5-02-L3d">
+                                <rect key="frame" x="307" y="700.66666666666663" width="33" height="35.666666666666629"/>
+                                <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="x">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="18"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="clearButtonPressed:" destination="UVR-em-pSE" eventType="touchUpInside" id="2xs-at-Ljj"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LEm-dw-XOk"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="WdX-xC-bse" firstAttribute="top" secondItem="GMi-uK-n8a" secondAttribute="bottom" constant="13" id="0CU-ue-Bq4"/>
+                            <constraint firstItem="LEm-dw-XOk" firstAttribute="trailing" secondItem="NQ1-hm-jAk" secondAttribute="trailing" constant="60" id="45m-YV-LtY"/>
+                            <constraint firstItem="N2R-8h-WOT" firstAttribute="top" secondItem="LEm-dw-XOk" secondAttribute="top" constant="20" id="72z-yA-iWR"/>
+                            <constraint firstItem="LEm-dw-XOk" firstAttribute="trailing" secondItem="WdX-xC-bse" secondAttribute="trailing" constant="60" id="AXJ-Bb-KMo"/>
+                            <constraint firstItem="WmW-ks-I7g" firstAttribute="centerX" secondItem="eew-iS-rhz" secondAttribute="centerX" id="AxQ-BQ-fzd"/>
+                            <constraint firstItem="NQ1-hm-jAk" firstAttribute="leading" secondItem="LEm-dw-XOk" secondAttribute="leading" constant="60" id="C5L-uC-fBK"/>
+                            <constraint firstItem="cuA-Zm-Jzt" firstAttribute="top" secondItem="w2Q-O6-4Ad" secondAttribute="bottom" constant="30" id="FHf-UY-4FX"/>
+                            <constraint firstItem="GMi-uK-n8a" firstAttribute="top" secondItem="8lZ-Br-ulQ" secondAttribute="bottom" constant="5" id="FPh-UH-BuV"/>
+                            <constraint firstItem="LEm-dw-XOk" firstAttribute="trailing" secondItem="cuA-Zm-Jzt" secondAttribute="trailing" constant="60" id="Fnl-OD-JbG"/>
+                            <constraint firstItem="GMi-uK-n8a" firstAttribute="centerX" secondItem="eew-iS-rhz" secondAttribute="centerX" id="Nhf-CH-4fI"/>
+                            <constraint firstItem="cuA-Zm-Jzt" firstAttribute="leading" secondItem="LEm-dw-XOk" secondAttribute="leading" constant="60" id="R3G-Oe-i1J"/>
+                            <constraint firstItem="w2Q-O6-4Ad" firstAttribute="leading" secondItem="LEm-dw-XOk" secondAttribute="leading" constant="60" id="SOX-OK-C7t"/>
+                            <constraint firstItem="ei5-02-L3d" firstAttribute="centerY" secondItem="cAV-Tg-ic9" secondAttribute="centerY" id="UB2-pc-phc"/>
+                            <constraint firstItem="NQ1-hm-jAk" firstAttribute="top" secondItem="WdX-xC-bse" secondAttribute="bottom" constant="30" id="X6g-0W-afg"/>
+                            <constraint firstItem="cAV-Tg-ic9" firstAttribute="top" secondItem="cuA-Zm-Jzt" secondAttribute="bottom" constant="10" id="YYg-m8-iFb"/>
+                            <constraint firstItem="8lZ-Br-ulQ" firstAttribute="centerX" secondItem="eew-iS-rhz" secondAttribute="centerX" id="Z80-ei-xP0"/>
+                            <constraint firstItem="WmW-ks-I7g" firstAttribute="top" secondItem="N2R-8h-WOT" secondAttribute="bottom" constant="5" id="iov-0h-WHX"/>
+                            <constraint firstItem="LEm-dw-XOk" firstAttribute="trailing" secondItem="N2R-8h-WOT" secondAttribute="trailing" constant="20" id="kK5-w4-Oog"/>
+                            <constraint firstItem="N2R-8h-WOT" firstAttribute="leading" secondItem="LEm-dw-XOk" secondAttribute="leading" constant="20" id="kc5-aT-bnt"/>
+                            <constraint firstItem="WdX-xC-bse" firstAttribute="leading" secondItem="LEm-dw-XOk" secondAttribute="leading" constant="60" id="oOt-rt-3OO"/>
+                            <constraint firstItem="8lZ-Br-ulQ" firstAttribute="top" secondItem="WmW-ks-I7g" secondAttribute="bottom" constant="5" id="p4b-k8-rjJ"/>
+                            <constraint firstItem="LEm-dw-XOk" firstAttribute="trailing" secondItem="w2Q-O6-4Ad" secondAttribute="trailing" constant="60" id="vgO-51-1PX"/>
+                            <constraint firstItem="ei5-02-L3d" firstAttribute="leading" secondItem="cAV-Tg-ic9" secondAttribute="trailing" constant="49.333333333333371" id="xEK-hz-nre"/>
+                            <constraint firstItem="cAV-Tg-ic9" firstAttribute="centerX" secondItem="eew-iS-rhz" secondAttribute="centerX" id="yB3-ao-ifc"/>
+                            <constraint firstItem="w2Q-O6-4Ad" firstAttribute="top" secondItem="NQ1-hm-jAk" secondAttribute="bottom" constant="30" id="zVT-TJ-48P"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Keypad" image="Keypad" selectedImage="Keypad" id="aRD-EJ-IXD"/>
+                    <connections>
+                        <outlet property="addNumberButton" destination="WmW-ks-I7g" id="Iwo-Il-RaY"/>
+                        <outlet property="addToExistingContact" destination="GMi-uK-n8a" id="UrK-g7-Uy8"/>
+                        <outlet property="clearButtonPressed" destination="ei5-02-L3d" id="kJp-wl-m6c"/>
+                        <outlet property="createNewContact" destination="8lZ-Br-ulQ" id="89K-yf-E0D"/>
+                        <outlet property="phoneNumber" destination="N2R-8h-WOT" id="hgm-Fr-Z5h"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iRH-Ll-hc7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1933.5877862595419" y="680.98591549295782"/>
+        </scene>
+        <!--AddNewContactViewController-->
+        <scene sceneID="i1y-o6-Fst">
+            <objects>
+                <viewController storyboardIdentifier="PopOverAddNewContactVC" title="AddNewContactViewController" id="fo5-fN-b3w" customClass="AddNewContactViewController" customModule="PhoneApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="TBA-yC-UJM">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="First name" textAlignment="natural" minimumFontSize="15" translatesAutoresizingMaskIntoConstraints="NO" id="g7C-BB-dlw">
+                                <rect key="frame" x="20" y="487" width="390" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="3n3-MD-Ydq"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="words" autocorrectionType="no" spellCheckingType="no" smartDashesType="no"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Last name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Piz-FF-WYe">
+                                <rect key="frame" x="20" y="532" width="390" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="UUb-9O-RLP"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="words" autocorrectionType="no" smartInsertDeleteType="no"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Phone number" textAlignment="natural" minimumFontSize="14" translatesAutoresizingMaskIntoConstraints="NO" id="hoW-51-ToI">
+                                <rect key="frame" x="20" y="612" width="390" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="zxG-ZC-TbR"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                            </textField>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Contact" translatesAutoresizingMaskIntoConstraints="NO" id="Dya-Gy-cPM">
+                                <rect key="frame" x="90" y="143" width="250" height="250"/>
+                                <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="250" id="Oir-7X-aib"/>
+                                    <constraint firstAttribute="width" constant="250" id="miz-6Y-ohR"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="clipsToBound" value="YES"/>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="125"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bLe-KV-pv5">
+                                <rect key="frame" x="142" y="413" width="146" height="44"/>
+                                <color key="backgroundColor" systemColor="linkColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="146" id="N4X-GP-XPN"/>
+                                    <constraint firstAttribute="height" constant="44" id="RWC-7L-b3l"/>
+                                </constraints>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Add Photo">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="25"/>
+                                </buttonConfiguration>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <integer key="value" value="20"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="addPhoto:" destination="fo5-fN-b3w" eventType="touchUpInside" id="Isp-8g-1dS"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="add to favorite:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="R7e-zg-9S6">
+                                <rect key="frame" x="20" y="692" width="150" height="45"/>
+                                <color key="tintColor" systemColor="tintColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="d7h-1d-Qe3"/>
+                                    <constraint firstAttribute="width" constant="150" id="nuv-fF-Ufr"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                <nil key="textColor"/>
+                                <color key="highlightedColor" systemColor="tintColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Tzf-v7-302">
+                                <rect key="frame" x="175" y="692" width="59" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="5tt-7r-Nzy"/>
+                                </constraints>
+                                <color key="tintColor" systemColor="tintColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="Favorites">
+                                    <backgroundConfiguration key="background"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="favoriteIconTapped:" destination="fo5-fN-b3w" eventType="touchUpInside" id="WrF-WF-eu1"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="a4r-8R-Wi7"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="R7e-zg-9S6" firstAttribute="top" secondItem="hoW-51-ToI" secondAttribute="bottom" constant="35" id="2XR-r7-mJF"/>
+                            <constraint firstItem="bLe-KV-pv5" firstAttribute="top" secondItem="Dya-Gy-cPM" secondAttribute="bottom" constant="20" id="4mZ-oo-kBZ"/>
+                            <constraint firstItem="Dya-Gy-cPM" firstAttribute="centerX" secondItem="TBA-yC-UJM" secondAttribute="centerX" id="5WH-x6-RwT"/>
+                            <constraint firstItem="Tzf-v7-302" firstAttribute="leading" secondItem="R7e-zg-9S6" secondAttribute="trailing" constant="5" id="64g-6F-vdo"/>
+                            <constraint firstItem="hoW-51-ToI" firstAttribute="leading" secondItem="a4r-8R-Wi7" secondAttribute="leading" constant="20" id="8UN-2A-wvw"/>
+                            <constraint firstItem="g7C-BB-dlw" firstAttribute="leading" secondItem="a4r-8R-Wi7" secondAttribute="leading" constant="20" id="BNZ-w2-Wmf"/>
+                            <constraint firstItem="a4r-8R-Wi7" firstAttribute="trailing" secondItem="g7C-BB-dlw" secondAttribute="trailing" constant="20" id="CRA-Qh-fow"/>
+                            <constraint firstItem="bLe-KV-pv5" firstAttribute="centerX" secondItem="Dya-Gy-cPM" secondAttribute="centerX" id="Cib-Fc-lFa"/>
+                            <constraint firstItem="a4r-8R-Wi7" firstAttribute="trailing" secondItem="Piz-FF-WYe" secondAttribute="trailing" constant="20" id="FJE-yB-5ng"/>
+                            <constraint firstItem="Piz-FF-WYe" firstAttribute="top" secondItem="g7C-BB-dlw" secondAttribute="bottom" id="TsI-tY-KYV"/>
+                            <constraint firstItem="Dya-Gy-cPM" firstAttribute="top" secondItem="TBA-yC-UJM" secondAttribute="topMargin" constant="40" id="ZnS-Bn-lwd"/>
+                            <constraint firstItem="R7e-zg-9S6" firstAttribute="leading" secondItem="a4r-8R-Wi7" secondAttribute="leading" constant="20" id="aCt-yD-Oju"/>
+                            <constraint firstItem="Piz-FF-WYe" firstAttribute="leading" secondItem="a4r-8R-Wi7" secondAttribute="leading" constant="20" id="dZZ-lh-Vz2"/>
+                            <constraint firstItem="a4r-8R-Wi7" firstAttribute="trailing" secondItem="hoW-51-ToI" secondAttribute="trailing" constant="20" id="nu3-jE-UK9"/>
+                            <constraint firstItem="Tzf-v7-302" firstAttribute="top" secondItem="R7e-zg-9S6" secondAttribute="top" id="qTw-b5-P91"/>
+                            <constraint firstItem="g7C-BB-dlw" firstAttribute="top" secondItem="bLe-KV-pv5" secondAttribute="bottom" constant="30" id="rb1-Mj-TEI"/>
+                            <constraint firstItem="hoW-51-ToI" firstAttribute="top" secondItem="Piz-FF-WYe" secondAttribute="bottom" constant="35" id="uD5-2F-Fsd"/>
+                        </constraints>
+                    </view>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" title="New Contact" id="pEL-dx-mQy">
+                        <barButtonItem key="leftBarButtonItem" systemItem="cancel" id="g2O-we-lIV">
+                            <connections>
+                                <action selector="cancelAddContactPopOver:" destination="fo5-fN-b3w" id="il5-hB-8kA"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" systemItem="done" id="5XC-5V-aCp">
+                            <connections>
+                                <action selector="addContactDetails:" destination="fo5-fN-b3w" id="yYJ-e0-yhP"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <simulatedNavigationBarMetrics key="simulatedTopBarMetrics" prompted="NO"/>
+                    <simulatedToolbarMetrics key="simulatedBottomBarMetrics"/>
+                    <connections>
+                        <outlet property="favoriteIcon" destination="Tzf-v7-302" id="Pgt-VV-Tn8"/>
+                        <outlet property="firstName" destination="g7C-BB-dlw" id="HUv-Ak-FHA"/>
+                        <outlet property="imageView" destination="Dya-Gy-cPM" id="BmE-I8-e4y"/>
+                        <outlet property="lastName" destination="Piz-FF-WYe" id="4oE-Zu-sh6"/>
+                        <outlet property="phoneNumber" destination="hoW-51-ToI" id="UCf-6k-fso"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z5W-rM-Vs4" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2738" y="680"/>
+        </scene>
+        <!--Pop Over View Controller-->
+        <scene sceneID="hEM-vW-zA6">
+            <objects>
+                <viewController storyboardIdentifier="PopOverViewController" id="LY6-sn-Rd7" customClass="PopOverViewController" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="wOT-7r-nZJ">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5pS-Fu-lOB">
+                                <rect key="frame" x="125.66666666666669" y="69" width="179" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="35" id="KfT-cx-4mS"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Create New Contact"/>
+                                <connections>
+                                    <action selector="addNewContactTapped:" destination="LY6-sn-Rd7" eventType="touchUpInside" id="gf0-v0-DNh"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aK5-il-LaG">
+                                <rect key="frame" x="113.33333333333333" y="104" width="203.33333333333337" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="35" id="2Ul-be-fPP"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Add to Existing Contact"/>
+                                <connections>
+                                    <action selector="addToExistingContactTapped:" destination="LY6-sn-Rd7" eventType="touchUpInside" id="g4Q-7w-u0e"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="9am-mF-0ey"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="aK5-il-LaG" firstAttribute="top" secondItem="5pS-Fu-lOB" secondAttribute="bottom" id="5ns-zo-mkc"/>
+                            <constraint firstItem="5pS-Fu-lOB" firstAttribute="centerX" secondItem="wOT-7r-nZJ" secondAttribute="centerX" id="BaK-6t-6wR"/>
+                            <constraint firstItem="aK5-il-LaG" firstAttribute="centerX" secondItem="wOT-7r-nZJ" secondAttribute="centerX" id="G0l-es-AgB"/>
+                            <constraint firstItem="5pS-Fu-lOB" firstAttribute="top" secondItem="9am-mF-0ey" secondAttribute="top" constant="10" id="Gqz-gu-GlT"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tpI-Em-yWs" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2739" y="1368"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="vEF-rY-Cpq">
+            <objects>
+                <navigationController storyboardIdentifier="contactsNavigationController" automaticallyAdjustsScrollViewInsets="NO" id="GnQ-oD-iQu" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" systemItem="contacts" id="Qji-2k-wIc"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="R02-2i-dUI">
+                        <rect key="frame" x="0.0" y="59" width="430" height="96"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="PBv-id-69i" kind="relationship" relationship="rootViewController" id="PCE-3W-zjM"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tuT-X2-R1Y" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1933.953488372093" y="3.8626609442060089"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="6eU-gp-BQk">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="U11-ca-tVf" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" systemItem="favorites" id="yrw-P5-E9Q"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="Nw8-tk-PmD">
+                        <rect key="frame" x="0.0" y="59" width="430" height="96"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="fiZ-Sm-NNm"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="r0k-M0-UjT" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1933.953488372093" y="-1301.0729613733906"/>
+        </scene>
+    </scenes>
+    <designables>
+        <designable name="646-0g-AHN">
+            <size key="intrinsicContentSize" width="34.666666666666664" height="34.333333333333336"/>
+        </designable>
+        <designable name="7Vi-li-ywN">
+            <size key="intrinsicContentSize" width="34.666666666666664" height="34.333333333333336"/>
+        </designable>
+        <designable name="FnY-00-wqA">
+            <size key="intrinsicContentSize" width="34" height="34.333333333333336"/>
+        </designable>
+        <designable name="GZ8-I2-zs6">
+            <size key="intrinsicContentSize" width="33.333333333333336" height="34.333333333333336"/>
+        </designable>
+        <designable name="Gic-oe-iBm">
+            <size key="intrinsicContentSize" width="34.333333333333336" height="34.333333333333336"/>
+        </designable>
+        <designable name="HGv-Yf-vEu">
+            <size key="intrinsicContentSize" width="31.666666666666668" height="34.333333333333336"/>
+        </designable>
+        <designable name="I0A-N4-Ibz">
+            <size key="intrinsicContentSize" width="34.666666666666664" height="34.333333333333336"/>
+        </designable>
+        <designable name="WDJ-1g-xIl">
+            <size key="intrinsicContentSize" width="34.333333333333336" height="34.333333333333336"/>
+        </designable>
+        <designable name="aCi-7Z-1ee">
+            <size key="intrinsicContentSize" width="34.666666666666664" height="34.333333333333336"/>
+        </designable>
+        <designable name="bSo-dh-9xr">
+            <size key="intrinsicContentSize" width="31.666666666666668" height="34.333333333333336"/>
+        </designable>
+        <designable name="jFe-s0-QAz">
+            <size key="intrinsicContentSize" width="34.333333333333336" height="34.333333333333336"/>
+        </designable>
+        <designable name="zoe-t4-u98">
+            <size key="intrinsicContentSize" width="34.333333333333336" height="34.333333333333336"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="AddContact" width="35" height="35"/>
+        <image name="Call" width="60" height="60"/>
+        <image name="Contact" width="35" height="35"/>
+        <image name="Favorites" width="35" height="33.333332061767578"/>
+        <image name="Keypad" width="16" height="22"/>
+        <systemColor name="linkColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="tertiarySystemGroupedBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="tintColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

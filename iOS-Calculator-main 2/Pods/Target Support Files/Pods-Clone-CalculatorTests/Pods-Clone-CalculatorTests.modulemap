@@ -1,0 +1,6 @@
+framework module Pods_Clone_CalculatorTests {
+  umbrella header "Pods-Clone-CalculatorTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

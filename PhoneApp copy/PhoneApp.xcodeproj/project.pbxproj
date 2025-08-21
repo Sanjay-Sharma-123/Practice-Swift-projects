@@ -1,0 +1,734 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		51487A6B2B970C02005564C0 /* PopOverViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51487A6A2B970C02005564C0 /* PopOverViewController.swift */; };
+		514922312B9AE3760030C011 /* PhoneAppProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514922302B9AE3760030C011 /* PhoneAppProtocols.swift */; };
+		514AD1232B9D657600789BF7 /* UpdateContactDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514AD1222B9D657600789BF7 /* UpdateContactDetailsViewController.swift */; };
+		515DA9522B958BCA006E6240 /* RecentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515DA9512B958BCA006E6240 /* RecentsViewController.swift */; };
+		515DA9542B958C1D006E6240 /* ContactsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515DA9532B958C1D006E6240 /* ContactsViewController.swift */; };
+		515DA9562B958C3A006E6240 /* KeypadViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515DA9552B958C3A006E6240 /* KeypadViewController.swift */; };
+		515DA95A2B958DB4006E6240 /* CustomTabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515DA9592B958DB4006E6240 /* CustomTabBarViewController.swift */; };
+		515DA95C2B95B58E006E6240 /* CustomDialButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515DA95B2B95B58E006E6240 /* CustomDialButton.swift */; };
+		516D57D32B9041E200DDE5AC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516D57D22B9041E200DDE5AC /* AppDelegate.swift */; };
+		516D57D52B9041E200DDE5AC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516D57D42B9041E200DDE5AC /* SceneDelegate.swift */; };
+		516D57D72B9041E200DDE5AC /* FavoritesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516D57D62B9041E200DDE5AC /* FavoritesViewController.swift */; };
+		516D57DA2B9041E200DDE5AC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 516D57D82B9041E200DDE5AC /* Main.storyboard */; };
+		516D57DD2B9041E200DDE5AC /* PhoneApp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 516D57DB2B9041E200DDE5AC /* PhoneApp.xcdatamodeld */; };
+		516D57DF2B9041E300DDE5AC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 516D57DE2B9041E300DDE5AC /* Assets.xcassets */; };
+		516D57E22B9041E300DDE5AC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 516D57E02B9041E300DDE5AC /* LaunchScreen.storyboard */; };
+		516D57ED2B9041E300DDE5AC /* PhoneAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516D57EC2B9041E300DDE5AC /* PhoneAppTests.swift */; };
+		516D57F72B9041E400DDE5AC /* PhoneAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516D57F62B9041E400DDE5AC /* PhoneAppUITests.swift */; };
+		516D57F92B9041E400DDE5AC /* PhoneAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516D57F82B9041E400DDE5AC /* PhoneAppUITestsLaunchTests.swift */; };
+		51AF98E22B97238700875379 /* AddNewContactViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51AF98E12B97238700875379 /* AddNewContactViewController.swift */; };
+		51C0FDD62B99B2730040CBB4 /* ContactDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51C0FDD52B99B2730040CBB4 /* ContactDataModel.swift */; };
+		51C0FDD82B99B31A0040CBB4 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51C0FDD72B99B31A0040CBB4 /* DatabaseManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		516D57E92B9041E300DDE5AC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 516D57C72B9041E200DDE5AC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 516D57CE2B9041E200DDE5AC;
+			remoteInfo = PhoneApp;
+		};
+		516D57F32B9041E400DDE5AC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 516D57C72B9041E200DDE5AC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 516D57CE2B9041E200DDE5AC;
+			remoteInfo = PhoneApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		51487A6A2B970C02005564C0 /* PopOverViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopOverViewController.swift; sourceTree = "<group>"; };
+		514922302B9AE3760030C011 /* PhoneAppProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAppProtocols.swift; sourceTree = "<group>"; };
+		514AD1222B9D657600789BF7 /* UpdateContactDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateContactDetailsViewController.swift; sourceTree = "<group>"; };
+		515DA9512B958BCA006E6240 /* RecentsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentsViewController.swift; sourceTree = "<group>"; };
+		515DA9532B958C1D006E6240 /* ContactsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactsViewController.swift; sourceTree = "<group>"; };
+		515DA9552B958C3A006E6240 /* KeypadViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeypadViewController.swift; sourceTree = "<group>"; };
+		515DA9592B958DB4006E6240 /* CustomTabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabBarViewController.swift; sourceTree = "<group>"; };
+		515DA95B2B95B58E006E6240 /* CustomDialButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDialButton.swift; sourceTree = "<group>"; };
+		516D57CF2B9041E200DDE5AC /* PhoneApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhoneApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		516D57D22B9041E200DDE5AC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		516D57D42B9041E200DDE5AC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		516D57D62B9041E200DDE5AC /* FavoritesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewController.swift; sourceTree = "<group>"; };
+		516D57D92B9041E200DDE5AC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		516D57DC2B9041E200DDE5AC /* PhoneApp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PhoneApp.xcdatamodel; sourceTree = "<group>"; };
+		516D57DE2B9041E300DDE5AC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		516D57E12B9041E300DDE5AC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		516D57E32B9041E300DDE5AC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		516D57E82B9041E300DDE5AC /* PhoneAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhoneAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		516D57EC2B9041E300DDE5AC /* PhoneAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAppTests.swift; sourceTree = "<group>"; };
+		516D57F22B9041E400DDE5AC /* PhoneAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhoneAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		516D57F62B9041E400DDE5AC /* PhoneAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAppUITests.swift; sourceTree = "<group>"; };
+		516D57F82B9041E400DDE5AC /* PhoneAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		51AF98E12B97238700875379 /* AddNewContactViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNewContactViewController.swift; sourceTree = "<group>"; };
+		51C0FDD52B99B2730040CBB4 /* ContactDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactDataModel.swift; sourceTree = "<group>"; };
+		51C0FDD72B99B31A0040CBB4 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		516D57CC2B9041E200DDE5AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		516D57E52B9041E300DDE5AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		516D57EF2B9041E400DDE5AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		516D57C62B9041E200DDE5AC = {
+			isa = PBXGroup;
+			children = (
+				516D57D12B9041E200DDE5AC /* PhoneApp */,
+				516D57EB2B9041E300DDE5AC /* PhoneAppTests */,
+				516D57F52B9041E400DDE5AC /* PhoneAppUITests */,
+				516D57D02B9041E200DDE5AC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		516D57D02B9041E200DDE5AC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				516D57CF2B9041E200DDE5AC /* PhoneApp.app */,
+				516D57E82B9041E300DDE5AC /* PhoneAppTests.xctest */,
+				516D57F22B9041E400DDE5AC /* PhoneAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		516D57D12B9041E200DDE5AC /* PhoneApp */ = {
+			isa = PBXGroup;
+			children = (
+				51C0FDCD2B9973960040CBB4 /* Application */,
+				51C0FDD92B99B6270040CBB4 /* Database */,
+				51C0FDD02B9974E50040CBB4 /* Screens */,
+				51C0FDCF2B9974140040CBB4 /* Storyboard */,
+				51C0FDCE2B9973D60040CBB4 /* Resources */,
+				516D57E32B9041E300DDE5AC /* Info.plist */,
+			);
+			path = PhoneApp;
+			sourceTree = "<group>";
+		};
+		516D57EB2B9041E300DDE5AC /* PhoneAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				516D57EC2B9041E300DDE5AC /* PhoneAppTests.swift */,
+			);
+			path = PhoneAppTests;
+			sourceTree = "<group>";
+		};
+		516D57F52B9041E400DDE5AC /* PhoneAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				516D57F62B9041E400DDE5AC /* PhoneAppUITests.swift */,
+				516D57F82B9041E400DDE5AC /* PhoneAppUITestsLaunchTests.swift */,
+			);
+			path = PhoneAppUITests;
+			sourceTree = "<group>";
+		};
+		51C0FDCD2B9973960040CBB4 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				516D57D22B9041E200DDE5AC /* AppDelegate.swift */,
+				516D57D42B9041E200DDE5AC /* SceneDelegate.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		51C0FDCE2B9973D60040CBB4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				516D57DE2B9041E300DDE5AC /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		51C0FDCF2B9974140040CBB4 /* Storyboard */ = {
+			isa = PBXGroup;
+			children = (
+				516D57D82B9041E200DDE5AC /* Main.storyboard */,
+				516D57E02B9041E300DDE5AC /* LaunchScreen.storyboard */,
+			);
+			path = Storyboard;
+			sourceTree = "<group>";
+		};
+		51C0FDD02B9974E50040CBB4 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				51C0FDD12B998ECC0040CBB4 /* Products */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		51C0FDD12B998ECC0040CBB4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				51C0FDD22B998EDA0040CBB4 /* model */,
+				51C0FDD32B998EEF0040CBB4 /* view */,
+				51C0FDD42B998F010040CBB4 /* ViewModel */,
+			);
+			path = Products;
+			sourceTree = "<group>";
+		};
+		51C0FDD22B998EDA0040CBB4 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				51C0FDD52B99B2730040CBB4 /* ContactDataModel.swift */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
+		51C0FDD32B998EEF0040CBB4 /* view */ = {
+			isa = PBXGroup;
+			children = (
+				515DA95B2B95B58E006E6240 /* CustomDialButton.swift */,
+				516D57D62B9041E200DDE5AC /* FavoritesViewController.swift */,
+				51AF98E12B97238700875379 /* AddNewContactViewController.swift */,
+				515DA9512B958BCA006E6240 /* RecentsViewController.swift */,
+				515DA9532B958C1D006E6240 /* ContactsViewController.swift */,
+				515DA9552B958C3A006E6240 /* KeypadViewController.swift */,
+				51487A6A2B970C02005564C0 /* PopOverViewController.swift */,
+				515DA9592B958DB4006E6240 /* CustomTabBarViewController.swift */,
+				514922302B9AE3760030C011 /* PhoneAppProtocols.swift */,
+				514AD1222B9D657600789BF7 /* UpdateContactDetailsViewController.swift */,
+			);
+			path = view;
+			sourceTree = "<group>";
+		};
+		51C0FDD42B998F010040CBB4 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		51C0FDD92B99B6270040CBB4 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				516D57DB2B9041E200DDE5AC /* PhoneApp.xcdatamodeld */,
+				51C0FDD72B99B31A0040CBB4 /* DatabaseManager.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		516D57CE2B9041E200DDE5AC /* PhoneApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 516D57FC2B9041E400DDE5AC /* Build configuration list for PBXNativeTarget "PhoneApp" */;
+			buildPhases = (
+				516D57CB2B9041E200DDE5AC /* Sources */,
+				516D57CC2B9041E200DDE5AC /* Frameworks */,
+				516D57CD2B9041E200DDE5AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhoneApp;
+			productName = PhoneApp;
+			productReference = 516D57CF2B9041E200DDE5AC /* PhoneApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		516D57E72B9041E300DDE5AC /* PhoneAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 516D57FF2B9041E400DDE5AC /* Build configuration list for PBXNativeTarget "PhoneAppTests" */;
+			buildPhases = (
+				516D57E42B9041E300DDE5AC /* Sources */,
+				516D57E52B9041E300DDE5AC /* Frameworks */,
+				516D57E62B9041E300DDE5AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				516D57EA2B9041E300DDE5AC /* PBXTargetDependency */,
+			);
+			name = PhoneAppTests;
+			productName = PhoneAppTests;
+			productReference = 516D57E82B9041E300DDE5AC /* PhoneAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		516D57F12B9041E400DDE5AC /* PhoneAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 516D58022B9041E400DDE5AC /* Build configuration list for PBXNativeTarget "PhoneAppUITests" */;
+			buildPhases = (
+				516D57EE2B9041E400DDE5AC /* Sources */,
+				516D57EF2B9041E400DDE5AC /* Frameworks */,
+				516D57F02B9041E400DDE5AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				516D57F42B9041E400DDE5AC /* PBXTargetDependency */,
+			);
+			name = PhoneAppUITests;
+			productName = PhoneAppUITests;
+			productReference = 516D57F22B9041E400DDE5AC /* PhoneAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		516D57C72B9041E200DDE5AC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					516D57CE2B9041E200DDE5AC = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					516D57E72B9041E300DDE5AC = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 516D57CE2B9041E200DDE5AC;
+					};
+					516D57F12B9041E400DDE5AC = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 516D57CE2B9041E200DDE5AC;
+					};
+				};
+			};
+			buildConfigurationList = 516D57CA2B9041E200DDE5AC /* Build configuration list for PBXProject "PhoneApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 516D57C62B9041E200DDE5AC;
+			productRefGroup = 516D57D02B9041E200DDE5AC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				516D57CE2B9041E200DDE5AC /* PhoneApp */,
+				516D57E72B9041E300DDE5AC /* PhoneAppTests */,
+				516D57F12B9041E400DDE5AC /* PhoneAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		516D57CD2B9041E200DDE5AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				516D57E22B9041E300DDE5AC /* LaunchScreen.storyboard in Resources */,
+				516D57DF2B9041E300DDE5AC /* Assets.xcassets in Resources */,
+				516D57DA2B9041E200DDE5AC /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		516D57E62B9041E300DDE5AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		516D57F02B9041E400DDE5AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		516D57CB2B9041E200DDE5AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				515DA9522B958BCA006E6240 /* RecentsViewController.swift in Sources */,
+				516D57DD2B9041E200DDE5AC /* PhoneApp.xcdatamodeld in Sources */,
+				51C0FDD82B99B31A0040CBB4 /* DatabaseManager.swift in Sources */,
+				51487A6B2B970C02005564C0 /* PopOverViewController.swift in Sources */,
+				515DA95A2B958DB4006E6240 /* CustomTabBarViewController.swift in Sources */,
+				51AF98E22B97238700875379 /* AddNewContactViewController.swift in Sources */,
+				514922312B9AE3760030C011 /* PhoneAppProtocols.swift in Sources */,
+				515DA9562B958C3A006E6240 /* KeypadViewController.swift in Sources */,
+				514AD1232B9D657600789BF7 /* UpdateContactDetailsViewController.swift in Sources */,
+				515DA95C2B95B58E006E6240 /* CustomDialButton.swift in Sources */,
+				516D57D72B9041E200DDE5AC /* FavoritesViewController.swift in Sources */,
+				51C0FDD62B99B2730040CBB4 /* ContactDataModel.swift in Sources */,
+				516D57D32B9041E200DDE5AC /* AppDelegate.swift in Sources */,
+				516D57D52B9041E200DDE5AC /* SceneDelegate.swift in Sources */,
+				515DA9542B958C1D006E6240 /* ContactsViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		516D57E42B9041E300DDE5AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				516D57ED2B9041E300DDE5AC /* PhoneAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		516D57EE2B9041E400DDE5AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				516D57F92B9041E400DDE5AC /* PhoneAppUITestsLaunchTests.swift in Sources */,
+				516D57F72B9041E400DDE5AC /* PhoneAppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		516D57EA2B9041E300DDE5AC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 516D57CE2B9041E200DDE5AC /* PhoneApp */;
+			targetProxy = 516D57E92B9041E300DDE5AC /* PBXContainerItemProxy */;
+		};
+		516D57F42B9041E400DDE5AC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 516D57CE2B9041E200DDE5AC /* PhoneApp */;
+			targetProxy = 516D57F32B9041E400DDE5AC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		516D57D82B9041E200DDE5AC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				516D57D92B9041E200DDE5AC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		516D57E02B9041E300DDE5AC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				516D57E12B9041E300DDE5AC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		516D57FA2B9041E400DDE5AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		516D57FB2B9041E400DDE5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		516D57FD2B9041E400DDE5AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhoneApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.PhoneApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		516D57FE2B9041E400DDE5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PhoneApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.PhoneApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		516D58002B9041E400DDE5AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.PhoneAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhoneApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhoneApp";
+			};
+			name = Debug;
+		};
+		516D58012B9041E400DDE5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.PhoneAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhoneApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhoneApp";
+			};
+			name = Release;
+		};
+		516D58032B9041E400DDE5AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.PhoneAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhoneApp;
+			};
+			name = Debug;
+		};
+		516D58042B9041E400DDE5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.PhoneAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PhoneApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		516D57CA2B9041E200DDE5AC /* Build configuration list for PBXProject "PhoneApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				516D57FA2B9041E400DDE5AC /* Debug */,
+				516D57FB2B9041E400DDE5AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		516D57FC2B9041E400DDE5AC /* Build configuration list for PBXNativeTarget "PhoneApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				516D57FD2B9041E400DDE5AC /* Debug */,
+				516D57FE2B9041E400DDE5AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		516D57FF2B9041E400DDE5AC /* Build configuration list for PBXNativeTarget "PhoneAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				516D58002B9041E400DDE5AC /* Debug */,
+				516D58012B9041E400DDE5AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		516D58022B9041E400DDE5AC /* Build configuration list for PBXNativeTarget "PhoneAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				516D58032B9041E400DDE5AC /* Debug */,
+				516D58042B9041E400DDE5AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		516D57DB2B9041E200DDE5AC /* PhoneApp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				516D57DC2B9041E200DDE5AC /* PhoneApp.xcdatamodel */,
+			);
+			currentVersion = 516D57DC2B9041E200DDE5AC /* PhoneApp.xcdatamodel */;
+			path = PhoneApp.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 516D57C72B9041E200DDE5AC /* Project object */;
+}

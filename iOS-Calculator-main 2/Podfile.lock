@@ -1,0 +1,24 @@
+PODS:
+  - Google-Mobile-Ads-SDK (11.8.0):
+    - GoogleUserMessagingPlatform (>= 1.1)
+  - GoogleUserMessagingPlatform (2.5.0)
+  - MBProgressHUD (1.2.0)
+
+DEPENDENCIES:
+  - Google-Mobile-Ads-SDK
+  - MBProgressHUD
+
+SPEC REPOS:
+  trunk:
+    - Google-Mobile-Ads-SDK
+    - GoogleUserMessagingPlatform
+    - MBProgressHUD
+
+SPEC CHECKSUMS:
+  Google-Mobile-Ads-SDK: c1c53687b572122c5b0bdaf354335bbf40fd81ef
+  GoogleUserMessagingPlatform: 6b4f48a370e77ce121d034c908cc6ee4fdafaf13
+  MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
+
+PODFILE CHECKSUM: c83a65eef5ffed5dbdf22f996c6225a192befb62
+
+COCOAPODS: 1.15.2
